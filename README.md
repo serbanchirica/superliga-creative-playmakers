@@ -33,6 +33,6 @@ The analysis covers a filtered sample, not the entire league. Creative output sh
 
 ## Author
 
-Șerban Chirică | ModernEnganche
+Șerban Chirica | ModernEnganche
 
 Football Analytics • Scouting • Python
